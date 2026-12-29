@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Renuka! 
 
-<!--
-**Renukaxdev/Renukaxdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BCA student who is interested in programming and web development.
 
-Here are some ideas to get you started:
+I'm currently learning HTML, CSS and JavaScript. I also have basic knowledge of C programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I created this GitHub profile to share my coding practice, save the things I learn and work on small projects as I improve my skills.
+
+### Currently Learning
+- HTML
+- CSS
+- JavaScript
+- C Programming
+- Git and GitHub
+
+### My Goals
+- Improve my programming logic.
+- Learn to write code independently.
+- Build my first websites and projects.
+- Become a skilled frontend developer.
+
+I'm just getting started, and there's a lot more to learn!
+
+Thanks for visiting my profile! 
